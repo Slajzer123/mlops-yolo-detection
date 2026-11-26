@@ -45,3 +45,4 @@ data/mlflow-server/
 # Lab 05 inference inputs and results
 data/inference/input/
 data/inference/output/
+data/mlflow-local/
