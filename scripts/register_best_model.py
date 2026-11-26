@@ -34,9 +34,20 @@ def main():
     best = runs[0]
     print(f"Best run: {best.info.run_name} ({best.info.run_id}) {args.metric}={best.data.metrics[args.metric]:.4f}")
 
-    version = mlflow.register_model(f"runs:/{best.info.run_id}/model", args.model_name)
-    client.update_registered_model(args.model_name,
-                                   description="YOLO11n, Construction-PPE-small, detection of PPE on construction sites")
+    # best.pt логується як звичайний артефакт (не MLflow flavor), тому версію створюємо
+    # напряму з каталогу артефактів run: source = <artifact_uri>/model
+    try:
+        client.create_registered_model(
+            args.model_name,
+            description="YOLO11n, Construction-PPE-small, detection of PPE on construction sites")
+    except mlflow.exceptions.MlflowException:
+        pass  # модель уже зареєстрована: додаємо нову версію
+    version = client.create_model_version(
+        name=args.model_name,
+        source=f"{best.info.artifact_uri}/model",
+        run_id=best.info.run_id,
+        tags={"run_name": best.info.run_name},
+    )
     client.update_model_version(args.model_name, version.version,
                                 description=f"{args.metric}={best.data.metrics[args.metric]:.4f}, run={best.info.run_name}")
     # Стадії (Staging/Production) у MLflow 3 реалізуються через aliases + теги
@@ -45,7 +56,7 @@ def main():
     client.set_model_version_tag(args.model_name, version.version, args.metric,
                                  f"{best.data.metrics[args.metric]:.4f}")
     print(f"Registered {args.model_name} v{version.version} with alias '@{args.stage.lower()}'")
-    print(f"Load it with: mlflow.artifacts.download_artifacts('models:/{args.model_name}@{args.stage.lower()}')")
+    print(f"Download: mlflow.artifacts.download_artifacts('models:/{args.model_name}@{args.stage.lower()}')")
 
 
 if __name__ == "__main__":
