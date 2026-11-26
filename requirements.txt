@@ -1,0 +1,16 @@
+# CPU-версію PyTorch встановити окремо (до цього файлу):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# ЛР1: базове середовище
+ultralytics>=8.3
+opencv-python-headless
+jupyter
+notebook
+ipykernel
+matplotlib
+pandas
+numpy
+pyyaml
+python-dotenv
+dvc
+# ЛР4: відстеження експериментів
+mlflow>=3.0

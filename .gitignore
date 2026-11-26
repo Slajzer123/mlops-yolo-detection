@@ -1,0 +1,46 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Environment and system files
+.env
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# YOLO / ML artifacts
+runs/
+models/
+*.pt
+*.onnx
+*.engine
+*.zip
+*.tar
+*.tar.gz
+
+# Datasets are tracked by DVC, not Git
+datasets/*
+!datasets/.gitkeep
+!datasets/*.dvc
+
+# Raw and processed data
+data/raw/
+data/processed/
+
+# Smoke test downloaded image
+bus.jpg
+
+# Lab 03: experiment outputs (artifacts/ is tracked by DVC)
+experiments/
+
+# Lab 04: MLflow local storage
+mlflow.db
+mlruns/
+mlartifacts/
+data/mlflow-server/
+
+# Lab 05 inference inputs and results
+data/inference/input/
+data/inference/output/
