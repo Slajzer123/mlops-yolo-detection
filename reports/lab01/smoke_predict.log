@@ -1,0 +1,12 @@
+8.4.219
+
+image 1/1 /home/claude/mlops-yolo-detection/.venv/lib/python3.13/site-packages/ultralytics/assets/bus.jpg: 640x480 4 persons, 1 bus, 1954.9ms
+Speed: 491.0ms preprocess, 1954.9ms inference, 432.5ms postprocess per image at shape (1, 3, 640, 480)
+Results saved to [1m/home/claude/mlops-yolo-detection/runs/detect/runs/smoke_predict[0m
+Smoke test completed.
+Number of result objects: 1
+object: bus, confidence: 0.94, box: [4, 229, 796, 728]
+object: person, confidence: 0.89, box: [671, 395, 810, 879]
+object: person, confidence: 0.88, box: [47, 400, 239, 904]
+object: person, confidence: 0.86, box: [223, 409, 344, 860]
+object: person, confidence: 0.62, box: [0, 556, 69, 872]

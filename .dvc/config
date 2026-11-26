@@ -1,4 +1,5 @@
 [core]
     remote = localstorage
+    analytics = false
 ['remote "localstorage"']
-    url = ../../../dvc-storage/mlops-yolo-detection
+    url = ../../dvc-storage/mlops-yolo-detection

@@ -1,0 +1,5 @@
+У повному датасеті немає test — test сформовано з невикористаних зображень val
+train:  100 images (без розмітки: 0)
+val  :   30 images (без розмітки: 0)
+test :   30 images (без розмітки: 0)
+Створено datasets/construction-ppe-small/data.yaml (12 класів)

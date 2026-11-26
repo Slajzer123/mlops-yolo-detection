@@ -1,0 +1,7 @@
+Docker version 29.9.3, build 5457199
+Unable to find image 'hello-world:latest' locally
+docker: Error response from daemon: failed to resolve reference "docker.io/library/hello-world:latest": failed to do request: Head "https://registry-1.docker.io/v2/library/hello-world/manifests/latest": Forbidden (agent proxy: no rule or network setting allows this host)
+
+Run 'docker run --help' for more information
+
+Run 'docker run --help' for more information
