@@ -63,7 +63,7 @@ def main():
         device=args.device,
         conf=args.conf,
         save=True,
-        project=str(output.parent),
+        project=str(output.parent.resolve()),  # абсолютний шлях: інакше Ultralytics 8.4 кладе project у runs/detect/
         name=output.name,
         exist_ok=True,
         verbose=False,

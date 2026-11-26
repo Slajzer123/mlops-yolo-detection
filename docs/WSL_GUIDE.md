@@ -193,8 +193,8 @@ python scripts/analyze_metrics.py --results runs/detect/lab03_script/demo_run/re
 ## ЛР4. MLflow
 
 ### Частина 1 — локально з Jupyter
-Відкрити `notebooks/lab04_mlflow.ipynb` і виконати всі комірки (потребує
-`runs/detect/lab03_notebook/...` — якщо цієї папки немає, спершу запусти notebook ЛР3).
+Відкрити `notebooks/lab04_mlflow.ipynb` і виконати всі комірки (використовує результати
+`runs/detect/lab03_notebook/...`, вони є в архіві). Notebook сам створить `data/mlflow-local/`.
 ```bash
 mlflow ui --backend-store-uri sqlite:///data/mlflow-local/mlflow.db --host 127.0.0.1 --port 5000
 ```
@@ -208,12 +208,14 @@ docker compose -f configs/mlflow/compose.yaml up -d
 docker compose -f configs/mlflow/compose.yaml ps
 curl -f http://127.0.0.1:5000/health
 ```
-📸. Далі два експерименти (на CPU ~10 і ~20 хв):
+📸. **В архіві `data/mlflow-server/` вже містить обидва мої експерименти (exp01, exp02) і
+зареєстровану модель** — після `up -d` вони одразу видно в UI, повторне навчання не обов'язкове.
+Якщо хочеш показати запуск наживо (на CPU ~7 і ~16 хв), дай інші імена, щоб не плутати:
 ```bash
 export MLFLOW_TRACKING_URI=http://127.0.0.1:5000
-python scripts/train_yolo.py --epochs 20 --imgsz 416 --batch 8 --name yolo11n_mlflow_exp01
-python scripts/train_yolo.py --epochs 20 --imgsz 640 --batch 8 --name yolo11n_mlflow_exp02
-python scripts/register_best_model.py --stage Production
+python scripts/train_yolo.py --epochs 20 --imgsz 416 --batch 8 --name yolo11n_mlflow_exp03
+python scripts/register_best_model.py --stage Production   # перереєструє найкращий run
+# для демо на захисті вистачить: --epochs 2 --name demo_live
 ```
 📸 MLflow UI: список run, порівняння (Compare) двох run, графіки mAP, артефакти (best.pt),
 📸 Models → construction-ppe-yolo11n (alias `production`).
