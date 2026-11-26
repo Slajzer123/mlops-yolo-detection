@@ -1,0 +1,21 @@
+Copied: runs/detect/lab03_script/yolo11n_construction_ppe_small/weights/best.pt -> artifacts/lab03/model/best.pt
+Copied: runs/detect/lab03_script/yolo11n_construction_ppe_small/weights/last.pt -> artifacts/lab03/model/last.pt
+Copied: runs/detect/lab03_script/yolo11n_construction_ppe_small/results.csv -> artifacts/lab03/metrics/results.csv
+Copied: runs/detect/lab03_script/yolo11n_construction_ppe_small/results.png -> artifacts/lab03/plots/results.png
+Copied: runs/detect/lab03_script/yolo11n_construction_ppe_small/confusion_matrix.png -> artifacts/lab03/plots/confusion_matrix.png
+Copied: runs/detect/lab03_script/yolo11n_construction_ppe_small/confusion_matrix_normalized.png -> artifacts/lab03/plots/confusion_matrix_normalized.png
+Copied: runs/detect/lab03_script/yolo11n_construction_ppe_small/BoxPR_curve.png -> artifacts/lab03/plots/BoxPR_curve.png
+Copied: runs/detect/lab03_script/yolo11n_construction_ppe_small/BoxF1_curve.png -> artifacts/lab03/plots/BoxF1_curve.png
+Copied: runs/detect/lab03_script/yolo11n_construction_ppe_small/labels.jpg -> artifacts/lab03/plots/labels.jpg
+Copied: runs/detect/lab03_script/yolo11n_construction_ppe_small/args.yaml -> artifacts/lab03/metadata/args.yaml
+Copied: runs/detect/lab03_script/yolo11n_construction_ppe_small/run_metadata.json -> artifacts/lab03/metadata/run_metadata.json
+Copied: runs/detect/lab03_prediction/predictions_best_model/source-56088ecf75821c1b93f4015a2bc0a071.jpg -> artifacts/lab03/predictions/source-56088ecf75821c1b93f4015a2bc0a071.jpg
+Copied: runs/detect/lab03_prediction/predictions_best_model/source-560a65e44fe956bc3c118c607d5f8c05.jpg -> artifacts/lab03/predictions/source-560a65e44fe956bc3c118c607d5f8c05.jpg
+Copied: runs/detect/lab03_prediction/predictions_best_model/source-565c1ab59a24c4d04e0909ae74c93f0d.jpg -> artifacts/lab03/predictions/source-565c1ab59a24c4d04e0909ae74c93f0d.jpg
+Copied: runs/detect/lab03_prediction/predictions_best_model/source-8497dd5065ce426e2d223085b4a773a0.jpg -> artifacts/lab03/predictions/source-8497dd5065ce426e2d223085b4a773a0.jpg
+Copied: runs/detect/lab03_prediction/predictions_best_model/source-a8c726058fc542d983d5eb9427f86f09.jpg -> artifacts/lab03/predictions/source-a8c726058fc542d983d5eb9427f86f09.jpg
+Copied: runs/detect/lab03_prediction/predictions_best_model/prediction_summary.json -> artifacts/lab03/predictions/prediction_summary.json
+Copied 5 prediction examples
+
+Artifact preparation completed
+Artifacts saved to: artifacts/lab03

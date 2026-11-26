@@ -1,0 +1,22 @@
+Results saved to [1m/home/claude/mlops-yolo-detection/runs/detect/lab03_prediction/predictions_best_model[0m
+{
+    "model": "runs/detect/lab03_script/yolo11n_construction_ppe_small/weights/best.pt",
+    "source": "datasets/construction-ppe-small/images/test",
+    "conf": 0.25,
+    "images": 30,
+    "detections": 295,
+    "detections_by_class": {
+        "Person": 64,
+        "boots": 47,
+        "gloves": 45,
+        "helmet": 30,
+        "vest": 30,
+        "no_boots": 22,
+        "goggles": 15,
+        "forklift": 13,
+        "no_vest": 11,
+        "no_helmet": 9,
+        "no_gloves": 9
+    }
+}
+Predictions saved to: /home/claude/mlops-yolo-detection/runs/detect/lab03_prediction/predictions_best_model

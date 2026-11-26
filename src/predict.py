@@ -7,7 +7,7 @@ results = model.predict(
     source=str(ASSETS / "bus.jpg"),  # або "https://ultralytics.com/images/bus.jpg"
     conf=0.25,
     save=True,
-    project="runs",
+    project="smoke",
     name="smoke_predict",
     exist_ok=True,
 )
