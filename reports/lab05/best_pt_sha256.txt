@@ -1,0 +1,1 @@
+730afac106d3d27ec49d4dd2db0608114be26c3d65576c07ac4acb81578e8b97  artifacts/lab03/model/best.pt

@@ -1,0 +1,8 @@
+Image size: 640
+Images processed: 8
+Total detections: 82
+Model load: 0.027 s
+Inference time: 2.04 s
+Throughput: 3.921 images/s
+Avg model inference: 78.47 ms/image
+Results saved to: data/inference/output/local_640

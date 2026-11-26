@@ -1,0 +1,4 @@
+val: Scanning /home/claude/mlops-yolo-detection/datasets/construction-ppe-small/labels/val.cache... 30 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 30/30 8.4Mit/s 0.0s
+                   all         30        398      0.853     0.0666     0.0889      0.048
+1 epochs completed in 0.004 hours.
+                   all         30        398      0.857     0.0666     0.0891     0.0481

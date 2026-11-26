@@ -1,0 +1,27 @@
+# ЛР5: Batch Inference через Docker Compose
+#   HOST_UID="$(id -u)" HOST_GID="$(id -g)" docker compose -f configs/inference/compose.yaml build
+#   HOST_UID="$(id -u)" HOST_GID="$(id -g)" docker compose -f configs/inference/compose.yaml run --rm yolo-inference
+services:
+  yolo-inference:
+    build:
+      context: ../..
+      dockerfile: configs/inference/Dockerfile
+    image: yolo-inference:1.0
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
+    environment:
+      HOME: /tmp
+    volumes:
+      - ../../artifacts/lab03/model/best.pt:/app/models/best.pt:ro
+      - ../../data/inference/input:/app/input:ro
+      - ../../data/inference/output:/app/output
+    command:
+      - --model
+      - /app/models/best.pt
+      - --source
+      - /app/input
+      - --output
+      - /app/output/compose
+      - --imgsz
+      - "416"
+      - --device
+      - cpu
