@@ -20,10 +20,11 @@ models/
 *.tar
 *.tar.gz
 
-# Datasets are tracked by DVC, not Git
-datasets/*
-!datasets/.gitkeep
-!datasets/*.dvc
+# Datasets are tracked by DVC, not Git.
+# Повний датасет і службові датасети не версіонуються взагалі,
+# construction-ppe-small ігнорується через datasets/.gitignore (створює `dvc add`).
+/datasets/construction-ppe/
+/datasets/coco8/
 
 # Raw and processed data
 data/raw/
